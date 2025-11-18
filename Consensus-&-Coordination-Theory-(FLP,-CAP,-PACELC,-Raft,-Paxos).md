@@ -1,9 +1,4 @@
 
-👉 **Consensus & Coordination Theory (FLP, CAP, PACELC, Raft, Paxos)**
-
-This is the single most impactful next topic given your current wiki structure.
-
-Below is a **fully-written Markdown wiki page**, ready to paste directly into a new GitHub Wiki page titled:
 
 ### **Consensus-and-Coordination-Theory**
 
