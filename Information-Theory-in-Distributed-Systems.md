@@ -19,3 +19,52 @@ It explains:
 Each service only holds a partial view of total system state.  
 As services interact, entropy grows:
 
+
+This mirrors your service mesh and boundary complexity.
+
+---
+
+# 3. Telemetry Is Lossy Compression  
+Logging and tracing are **compressed representations of reality**.
+
+Constraints:
+- You cannot log everything  
+- High-cardinality dimensions explode storage  
+- Tracing depth is limited  
+- Sampling is unavoidable  
+
+---
+
+# 4. The Observability Uncertainty Bound  
+> Measuring a system more precisely alters its performance.
+
+Because:
+- Deep tracing introduces latency  
+- Logging affects scheduling  
+- Instrumentation generates contention  
+
+Perfect observability is impossible.
+
+---
+
+# 5. Probabilistic Data Structures  
+To combat entropy:
+- Bloom Filters  
+- HyperLogLog  
+- Count-Min Sketch  
+- Reservoir Sampling  
+- Distributed trace sampling  
+
+These trade precision for performance.
+
+---
+
+# 6. Practical Implications  
+- Observability must embrace sampling  
+- Debugging distributed systems is probabilistic  
+- High-cardinality data is inherently expensive  
+- System timelines are approximations  
+
+---
+
+
