@@ -16,6 +16,7 @@ In the context of distributed systems, they provide tools to reason about safety
 
 ### Diagram: Formal Methods Workflow
 
+
 ```mermaid
 graph LR
     S[Formal Specification<br/>(e.g., TLA+, Z, Alloy)] --> M[Model / System Design]
@@ -23,8 +24,6 @@ graph LR
     V --> C[Correctness Assurance]
     C --> D[Deployment]
 ```
-
----
 
 ## 2. Why Distributed Systems Make Formality Hard
 
