@@ -19,8 +19,8 @@ In the context of distributed systems, they provide tools to reason about safety
 
 ```mermaid
 graph LR
-    S[Formal Specification<br/>(e.g., TLA+, Z, Alloy)] --> M[Model / System Design]
-    M --> V[Verification<br/>(model-checking, theorem-proving)]
+    S[Formal Specification(e.g., TLA+, Z, Alloy)] --> M[Model / System Design]
+    M --> V[Verification(model-checking, theorem-proving)]
     V --> C[Correctness Assurance]
     C --> D[Deployment]
 ```
